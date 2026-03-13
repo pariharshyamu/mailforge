@@ -1,0 +1,7 @@
+# Dev/demo files - not published to npm
+mailforge-demo.html
+mailforge-README.md
+*.tgz
+.git
+.gitignore
+node_modules

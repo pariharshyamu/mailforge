@@ -1,0 +1,41 @@
+{
+  "name": "@pariharshyamu/mailforge",
+  "version": "1.0.0",
+  "description": "A next-generation client-side email SDK — better than EmailJS. Multi-provider, template engine, queue+retry, rate limiting, batch send, plugin system, zero dependencies.",
+  "main": "mailforge.js",
+  "scripts": {
+    "test": "node -c mailforge.js"
+  },
+  "keywords": [
+    "email",
+    "emailjs",
+    "mailforge",
+    "sdk",
+    "email-sdk",
+    "client-email",
+    "resend",
+    "sendgrid",
+    "mailgun",
+    "template-engine",
+    "queue",
+    "retry",
+    "batch-email",
+    "plugin",
+    "zero-dependencies"
+  ],
+  "author": "Shyamu Parihar",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pariharshyamu/mailforge.git"
+  },
+  "homepage": "https://github.com/pariharshyamu/mailforge#readme",
+  "bugs": {
+    "url": "https://github.com/pariharshyamu/mailforge/issues"
+  },
+  "files": [
+    "mailforge.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
